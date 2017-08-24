@@ -7,7 +7,7 @@ Welcome to the teste wiki!<br>
 
 * #### psql nomedobanco    //  _**Entrar no banco de dados.**_ 
 
-* #### create table usuarios ( usuario JSONB ); // _** Criar um banco nosql (jsonb).**_
+* #### create table usuarios ( usuario JSONB ); //  _**Criar um banco nosql (jsonb).**_
 
 * #### INSERT INTO usuarios (usuario) values (‘{“nome”vagner”,”idade”:34:”}’);   //   _**Para inserir dados.**_
 
