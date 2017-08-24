@@ -1,7 +1,7 @@
 Welcome to the teste wiki!<br>
 # Comandos postgresql usando o nosql.<br>
 
-* ####  Sudo su – postges    //  _**Para  entrar no postgres.**_
+* ####  Sudo su – postgres    //  _**Para  entrar no postgres.**_
 
 * ####  createdb nomedobanco  //  _**Criar um banco de dados.**_
 
