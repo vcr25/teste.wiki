@@ -19,4 +19,26 @@ Welcome to the teste wiki!<br>
 <br>
 
 
-# (Site referencia. [Postgres Json](http://www.postgresqltutorial.com/postgresql-json/)).
+#### (Site referencia. [Postgres Json](http://www.postgresqltutorial.com/postgresql-json/)).
+<br>
+
+# Para instalar o PostgreSQL:
+
+`* deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main `
+
+`* wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \`
+`*   sudo apt-key add -`
+`* sudo apt-get update`
+
+`* apt-get install postgresql-9.6`
+ <br>
+Isso segundo o site, mas no meu note deu erro na instalação por isso baixei pelo _**Gerenciador de Aplicativos**_.
+(Link do site para instalação : [PostgreSQL](https://www.postgresql.org/download/linux/ubuntu/))
+
+Caso de algum erro com a senha do **postgreSql** tem que mexer no _pg_hba.conf_.
+* Abra o pg_hba.conf no editor ou pelo terminal. 
+* E edite a linha `host all all 127.0.0.1/32 md5` para `host all all 127.0.0.1/32 trust`.
+* Com isso todos usuários ficarão sem senha para logar, mas só precisa fazer isso caso não configure a senha ao instalar o PostgreSql, que foi meu caso.
+
+
+To usando  o pgAdmin, fica mais fácil que usar o terminal. [pgAdmin](https://www.pgadmin.org/)
